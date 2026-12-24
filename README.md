@@ -665,6 +665,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/DevBhavsar2901/LEETCODE/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/DevBhavsar2901/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0279-perfect-squares](https://github.com/DevBhavsar2901/LEETCODE/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/DevBhavsar2901/LEETCODE/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/DevBhavsar2901/LEETCODE/tree/master/0368-largest-divisible-subset) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/DevBhavsar2901/LEETCODE/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/DevBhavsar2901/LEETCODE/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -986,4 +987,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/DevBhavsar2901/LEETCODE/tree/master/0852-peak-index-in-a-mountain-array) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/DevBhavsar2901/LEETCODE/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
